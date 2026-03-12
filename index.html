@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institute of Digital Risk</title>
+    <meta name="description" content="IDR trains and deploys digital, cyber, and AI risk practitioners.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="glitch-wrapper">
+            <div class="glitch" data-text="INITIALIZING...">INITIALIZING...</div>
+        </div>
+        <div class="loading-bar"><div class="loading-progress"></div></div>
+        <div class="system-logs terminal-text"></div>
+    </div>
+
+    <!-- Futuristic Background Elements -->
+    <div class="perspective-grid"></div>
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+    
+    <!-- Orbs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <img src="logo.png" alt="IDR Logo" class="logo-image">
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" data-text="01.HOME">01.HOME</a></li>
+                    <li><a href="#about" data-text="02.ABOUT">02.ABOUT</a></li>
+                    <li><a href="#services" data-text="03.SERVICES">03.SERVICES</a></li>
+                    <li><a href="#community" data-text="04.NETWORK">04.NETWORK</a></li>
+                    <li><a href="#contact" data-text="05.UPLINK">05.UPLINK</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+            <div class="nav-cta desktop-only">
+                <a href="#services" class="btn btn-cyber btn-sm">
+                    <span class="btn-text">INITIATE</span>
+                    <span class="btn-glitch"></span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero section-visible">
+            <div class="container hero-content animate-on-scroll">
+                <div class="badge-cyber">
+                    <span class="pulse"></span> 
+                    SYS.STATUS: ONLINE // <span class="terminal-text" id="sys-time"></span>
+                </div>
+                
+                <h1 class="glitch-heading" data-text="Advancing the Future of Digital Risk">Advancing the Future of <br/><span class="neon-text">Digital Risk</span></h1>
+                
+                <div class="hero-desc-wrapper">
+                    <div class="deco-line"></div>
+                    <p class="scramble-text">IDR trains and deploys digital, cyber and AI risk practitioners through academic partnerships and industry collaboration.</p>
+                </div>
+                
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-cyber cta-btn">
+                        <span class="btn-text">EXPLORE_PROGRAMS</span>
+                    </a>
+                    <a href="#about" class="btn btn-ghost cta-btn">
+                        <span>[ VIEW_LOGS ]</span>
+                    </a>
+                </div>
+                
+                <div class="decorative-metrics desktop-only">
+                    <div class="metric"><span class="label">v_SEC:</span> <span class="val">99.9%</span></div>
+                    <div class="metric"><span class="label">THR:</span> <span class="val" id="random-thr">0.02</span></div>
+                    <div class="metric"><span class="label">AI_SYNC:</span> <span class="val">OPT</span></div>
+                </div>
+            </div>
+            
+            <div class="scroll-target">
+                <div class="target-crosshair"></div>
+                <span class="terminal-text">SCROLL_DOWN</span>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <div class="hex-deco"></div>
+                    <h2 class="glitch-heading-sm" data-text="ABOUT SYSTEM">ABOUT SYSTEM</h2>
+                    <p class="subtitle terminal-text">> CORE_OBJECTIVE</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="cyber-panel animate-on-scroll">
+                        <div class="panel-corners"></div>
+                        <div class="icon-wrapper">
+                            <span class="terminal-text" style="color: var(--primary-color);">// 01</span>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>Industry-led Node</h3>
+                        <p>The Institute of Digital Risk is an industry-led training and deployment institute dedicated to closing the global skills gap. We focus intensively on preparing professionals for rapidly evolving digital risk, cyber risk, and technology risk roles.</p>
+                        <div class="data-bar"><div class="data-fill" style="width: 85%"></div></div>
+                    </div>
+                    
+                    <div class="cyber-panel animate-on-scroll delay-1">
+                        <div class="panel-corners"></div>
+                        <div class="icon-wrapper">
+                            <span class="terminal-text" style="color: var(--primary-color);">// 02</span>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon><line x1="12" y1="22" x2="12" y2="12"></line><line x1="22" y1="8.5" x2="12" y2="12"></line><line x1="2" y1="8.5" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h3>Simulated Realities</h3>
+                        <p>Through strategic collaboration with top UK universities and industry partners, we provide real-world, project-based learning. This ensures our practitioners are practically equipped to manage the digital risks of tomorrow.</p>
+                        <div class="data-bar"><div class="data-fill" style="width: 92%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <div class="hex-deco"></div>
+                    <h2 class="glitch-heading-sm" data-text="CAPABILITIES">CAPABILITIES</h2>
+                    <p class="subtitle terminal-text">> EXECUTABLE_MODULES</p>
+                </div>
+                
+                <div class="cards-container">
+                    <div class="cyber-card animate-on-scroll">
+                        <div class="card-border"></div>
+                        <div class="card-corner-tr"></div>
+                        <div class="card-corner-bl"></div>
+                        <div class="tech-id">MOD_01</div>
+                        
+                        <div class="card-icon glow-icon">📚</div>
+                        <h3>Academy</h3>
+                        <p>Training programs and bootcamps preparing students and professionals for digital and cyber risk roles.</p>
+                        
+                        <a href="#" class="cyber-link">
+                            <span class="link-text">ACCESS</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                    
+                    <div class="cyber-card animate-on-scroll delay-1">
+                        <div class="card-border"></div>
+                        <div class="card-corner-tr"></div>
+                        <div class="card-corner-bl"></div>
+                        <div class="tech-id">MOD_02</div>
+                        
+                        <div class="card-icon glow-icon">💡</div>
+                        <h3>Innovation Lab</h3>
+                        <p>Development of new AI governance models, digital risk frameworks, and research collaboration.</p>
+                        
+                        <a href="#" class="cyber-link">
+                            <span class="link-text">ACCESS</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                    
+                    <div class="cyber-card animate-on-scroll delay-2">
+                        <div class="card-border"></div>
+                        <div class="card-corner-tr"></div>
+                        <div class="card-corner-bl"></div>
+                        <div class="tech-id">MOD_03</div>
+                        
+                        <div class="card-icon glow-icon">🛡️</div>
+                        <h3>Advisory Net</h3>
+                        <p>Helping organizations implement frameworks such as NIST, ISO 27001 and NIS2.</p>
+                        
+                        <a href="#" class="cyber-link">
+                            <span class="link-text">ACCESS</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pipeline-section animate-on-scroll">
+                    <div class="terminal-text text-center mb-2">> DATA_PIPELINE_FLOW</div>
+                    <div class="pipeline-container cyber-panel">
+                        <div class="panel-corners"></div>
+                        
+                        <div class="pipeline-step">
+                            <div class="step-num terminal-text">SEQ.1</div>
+                            <div class="step-hexagon">
+                                <div class="hex-inner"></div>
+                                <span class="step-icon">T</span>
+                            </div>
+                            <div class="step-text">TRAIN</div>
+                        </div>
+                        
+                        <div class="pipeline-arrow cyber-arrow"></div>
+                        
+                        <div class="pipeline-step">
+                            <div class="step-num terminal-text">SEQ.2</div>
+                            <div class="step-hexagon">
+                                <div class="hex-inner"></div>
+                                <span class="step-icon">H</span>
+                            </div>
+                            <div class="step-text">HIRE</div>
+                        </div>
+                        
+                        <div class="pipeline-arrow cyber-arrow delayed"></div>
+                        
+                        <div class="pipeline-step">
+                            <div class="step-num terminal-text">SEQ.3</div>
+                            <div class="step-hexagon active-hex">
+                                <div class="hex-inner"></div>
+                                <span class="step-icon">I</span>
+                            </div>
+                            <div class="step-text">INNOVATE</div>
+                        </div>
+                        
+                        <div class="pipeline-arrow cyber-arrow delayed-more"></div>
+                        
+                        <div class="pipeline-step">
+                            <div class="step-num terminal-text">SEQ.4</div>
+                            <div class="step-hexagon">
+                                <div class="hex-inner"></div>
+                                <span class="step-icon">D</span>
+                            </div>
+                            <div class="step-text">DEPLOY</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="community" class="community">
+            <div class="container">
+                <div class="community-grid">
+                    <div class="community-content animate-on-scroll">
+                        <div class="badge-cyber">NEURAL_NETWORK</div>
+                        <h2 class="glitch-heading-sm" data-text="THE GRID">THE GRID</h2>
+                        <p class="scramble-text-2">IDR proudly supports a growing ecosystem of talent and expertise. We foster upskilling in digital and cyber risk for a diverse range of nodes.</p>
+                        
+                        <ul class="cyber-list">
+                            <li>
+                                <div class="list-bracket">[</div>
+                                <div class="list-content">
+                                    <span class="terminal-text orange">></span> Students initializing first steps in tech protocols
+                                </div>
+                                <div class="list-bracket">]</div>
+                            </li>
+                            <li>
+                                <div class="list-bracket">[</div>
+                                <div class="list-content">
+                                    <span class="terminal-text orange">></span> Early-career units upgrading specializations
+                                </div>
+                                <div class="list-bracket">]</div>
+                            </li>
+                            <li>
+                                <div class="list-bracket">[</div>
+                                <div class="list-content">
+                                    <span class="terminal-text orange">></span> Vanguard practitioners in critical infrastructure
+                                </div>
+                                <div class="list-bracket">]</div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="community-visual animate-on-scroll delay-1">
+                        <!-- Holographic Globe placeholder -->
+                        <div class="holo-globe">
+                            <div class="globe-ring r1"></div>
+                            <div class="globe-ring r2"></div>
+                            <div class="globe-ring r3"></div>
+                            <div class="globe-core"></div>
+                            
+                            <div class="cyber-stat-float top-left">
+                                <div class="stat-val">5K+</div>
+                                <div class="stat-lbl terminal-text">ACTIVE_NODES</div>
+                                <div class="stat-line"></div>
+                            </div>
+                            
+                            <div class="cyber-stat-float bottom-right">
+                                <div class="stat-val">50+</div>
+                                <div class="stat-lbl terminal-text">CORP_PARTNERS</div>
+                                <div class="stat-line"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container animate-on-scroll">
+                <div class="contact-wrapper cyber-panel">
+                    <div class="panel-corners"></div>
+                    
+                    <div class="contact-info">
+                        <h2 class="glitch-heading-sm" data-text="OPEN CHANNEL">OPEN CHANNEL</h2>
+                        <p>Establish a secure connection with our mainframe. Await response vector.</p>
+                        
+                        <div class="tech-info-box">
+                            <div class="info-row">
+                                <span class="terminal-text muted">PROTOCOL:</span>
+                                <span>SMTP_SECURE</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="terminal-text muted">ADDRESS:</span>
+                                <span class="neon-text-sm">hello@instituteofdigitalrisk.com</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="terminal-text muted">LOCATION:</span>
+                                <span>LONDON_UK [ 51.5072° N, 0.1276° W ]</span>
+                            </div>
+                            <div class="info-row status">
+                                <span class="terminal-text muted">STATUS:</span>
+                                <span style="color: #0f0;">AWAITING_INPUT</span>
+                                <span class="blinking-cursor">_</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="cyber-form" id="contactForm">
+                        <div class="input-container">
+                            <label for="name" class="terminal-text">> IDENTIFIER_ [NAME]</label>
+                            <input type="text" id="name" name="name" required class="cyber-input" spellcheck="false">
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <div class="input-container">
+                            <label for="email" class="terminal-text">> RETURN_PATH_ [EMAIL]</label>
+                            <input type="email" id="email" name="email" required class="cyber-input" spellcheck="false">
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <div class="input-container">
+                            <label for="message" class="terminal-text">> PAYLOAD_ [DATA]</label>
+                            <textarea id="message" name="message" rows="4" required class="cyber-input textarea" spellcheck="false"></textarea>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-cyber submit-btn">
+                            <span class="btn-text">TRANSMIT_DATA</span>
+                            <span class="btn-glitch"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <img src="logo.png" alt="IDR Logo" class="logo-image" style="height: 40px;">
+                </a>
+                <p class="terminal-text muted mt-1">> SYSTEM_TERMINATION_SEQUENCE</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#" class="terminal-text">[ ENCRYPTION_POLICY ]</a>
+                <a href="#" class="terminal-text">[ TERMS_OF_UPLINK ]</a>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <div class="barcode">|||||| ||| |||| | ||||| || |||</div>
+            <p class="terminal-text muted">© 2026 INSTITUTE OF DIGITAL RISK // END_OF_FILE</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
